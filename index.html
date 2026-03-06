@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Watchhub & Accessories</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#0b0b0b;
+color:white;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:black;
+position:sticky;
+top:0;
+z-index:100;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+color:gold;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:gold;
+}
+
+/* HERO */
+
+.hero{
+height:70vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(to bottom,#000,#111);
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:10px;
+}
+
+.hero p{
+color:#bbb;
+font-size:20px;
+}
+
+/* SEARCH */
+
+.search-box{
+text-align:center;
+margin:40px;
+}
+
+.search-box input{
+padding:12px;
+width:250px;
+border:none;
+border-radius:6px;
+}
+
+/* PRODUCTS */
+
+.products{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+padding:40px;
+}
+
+.card{
+background:#141414;
+border-radius:12px;
+width:260px;
+padding:20px;
+text-align:center;
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px rgba(255,215,0,0.5);
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.card h3{
+margin:15px 0;
+}
+
+.price{
+color:gold;
+font-size:18px;
+margin-bottom:10px;
+}
+
+button{
+background:gold;
+border:none;
+padding:10px 20px;
+border-radius:6px;
+font-weight:bold;
+cursor:pointer;
+}
+
+button:hover{
+background:#ffd700;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+padding:60px 20px;
+background:#111;
+}
+
+.contact input,
+.contact textarea{
+display:block;
+margin:10px auto;
+padding:10px;
+width:250px;
+border:none;
+border-radius:5px;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:black;
+color:#aaa;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">⌚ Watchhub & Accessories</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Watches</a>
+<a href="#">Luxury</a>
+<a href="#">Accessories</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>Watchhub & Accessories</h1>
+<p>Luxury watches and premium accessories</p>
+
+</section>
+
+<div class="search-box">
+<input type="text" placeholder="Search watches...">
+</div>
+
+<section class="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49">
+<h3>Luxury Watch</h3>
+<p class="price">$899</p>
+<button onclick="view()">View</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1511385348-a52b4a160dc2">
+<h3>Smart Watch</h3>
+<p class="price">$399</p>
+<button onclick="view()">View</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1509048191080-d2984bad6ae5">
+<h3>Sport Watch</h3>
+<p class="price">$299</p>
+<button onclick="view()">View</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1547996160-81dfa63595aa">
+<h3>Classic Watch</h3>
+<p class="price">$499</p>
+<button onclick="view()">View</button>
+</div>
+
+</section>
+
+<section class="contact" id="contact">
+
+<h2>Contact Us</h2>
+
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Your Email">
+<textarea placeholder="Message"></textarea>
+
+<button onclick="send()">Send</button>
+
+</section>
+
+<footer>
+
+<p>© 2026 Watchhub & Accessories</p>
+
+</footer>
+
+<script>
+
+function view(){
+alert("Product page coming soon!");
+}
+
+function send(){
+alert("Message sent! We will contact you soon.");
+}
+
+</script>
+
+</body>
+  </html>
